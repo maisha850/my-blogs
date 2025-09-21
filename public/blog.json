@@ -1,0 +1,64 @@
+[
+  {
+    "id": 1,
+    "title": "The Future of React in 2025",
+    "author": "John Doe",
+    "date": "2025-09-01",
+    "readingTime":"4",
+    "coverPhoto": "https://picsum.photos/id/1015/600/300",
+    "content": "React continues to evolve with new features such as Server Components and Suspense for data fetching."
+  },
+  {
+    "id": 2,
+    "title": "Mastering JavaScript Closures",
+    "author": "Jane Smith",
+    "date": "2025-08-20",
+    "readingTime":"3",
+    "coverPhoto": "https://picsum.photos/id/1025/600/300",
+    "content": "Closures are one of the most powerful concepts in JavaScript, enabling data privacy and modular code."
+  },
+  {
+    "id": 3,
+    "title": "Why TypeScript is Taking Over",
+    "author": "David Wilson",
+    "date": "2025-08-15",
+    "readingTime":"5",
+    "coverPhoto": "https://picsum.photos/id/1035/600/300",
+    "content": "TypeScript offers static typing that makes JavaScript more predictable and easier to maintain."
+  },
+  {
+    "id": 4,
+    "title": "A Beginner’s Guide to TailwindCSS",
+    "author": "Emily Johnson",
+    "date": "2025-08-10",
+    "readingTime":"2",
+    "coverPhoto": "https://picsum.photos/id/1045/600/300",
+    "content": "TailwindCSS provides utility-first classes that speed up styling and make design highly customizable."
+  },
+  {
+    "id": 5,
+    "title": "Understanding the Event Loop",
+    "author": "Michael Brown",
+    "date": "2025-08-05",
+    "readingTime":"2",
+    "coverPhoto": "https://picsum.photos/id/1055/600/300",
+    "content": "The event loop is the heart of JavaScript concurrency model. It helps manage async tasks efficiently."
+  },
+  {
+    "id": 6,
+    "title": "10 Tips for Writing Clean Code",
+    "author": "Sarah Lee",
+    "date": "2025-07-30",
+    "readingTime":"5",
+    "coverPhoto": "https://picsum.photos/id/1065/600/300",
+    "content": "Clean code is about readability, simplicity, and maintainability. Learn 10 tips to improve your coding style."
+  },
+  {
+    "id": 7,
+    "title": "Exploring Next.js 15",
+    "author": "Chris Martin",
+    "date": "2025-07-25",
+    "readingTime":"6",
+    "coverPhoto": "https://picsum.photos/id/1075/600/300",
+    "content": "Next.js 15 introduces new data fetching patterns and improved performance for React applicati"}
+  ]
